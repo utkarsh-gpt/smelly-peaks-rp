@@ -6,13 +6,21 @@
       {
         "when": [
           "thirdperson_righthand",
-          "thirdperson_lefthand",
-          "firstperson_righthand",
-          "firstperson_lefthand"
+          "firstperson_righthand"
         ],
         "model": {
           "type": "minecraft:model",
           "model": "smellypeaks:item/fossil_watch_wrist"
+        }
+      },
+      {
+        "when": [
+          "thirdperson_lefthand",
+          "firstperson_lefthand"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "smellypeaks:item/fossil_watch_wrist_left"
         }
       }
     ],
