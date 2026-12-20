@@ -11,4 +11,4 @@ It gives custom looks to items added by the server plugins:
 | Road Shovel | `smellypeaks:road_shovel` |
 | Dye Brush | `smellypeaks:dye_brush` |
 
-The downloadable zip is attached to the [v1.0.1 release](https://github.com/utkarsh-gpt/smelly-peaks-rp/releases/tag/v1.0.1).
+The downloadable zip is attached to the [v1.0.2 release](https://github.com/utkarsh-gpt/smelly-peaks-rp/releases/tag/v1.0.2).
